@@ -1,4 +1,4 @@
-const { useState, useEffect } = React;
+import React, { useState, useEffect } from 'react';
 
 // Mock collaboration service
 const CollaborationService = {
@@ -519,5 +519,4 @@ const App = () => {
   );
 };
 
-// Render the app
-ReactDOM.render(<App />, document.getElementById('root'));
+export default App;
